@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rangeframe-cache"
+version = "0.1.0"
+description = "Persistent SQLite caching for partial time-series requests and keyed values"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.1"]
+keywords = ["cache", "sqlite", "time-series", "pandas"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
